@@ -1,1 +1,0 @@
-[Link to Atum's Wiki](https://atum.fandom.com/wiki/Atum_Wiki) _WIP_
